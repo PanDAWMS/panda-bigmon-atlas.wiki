@@ -30,8 +30,15 @@ Button 'Approve only steps before' sends command to submit only steps before val
 
 pic4 
 
-If approved Step has no Tasks defined it status could be changed back to default by clicking Reject button. It could be useful if problem is spotted immediately or Tasks were not created because of some problem.
+If approved Step has no Tasks defined it status could be changed back to default by clicking Reject button. It could be useful if problem is spotted immediately or Tasks were not created because of any problem.
 
+picwithreject
+
+It's two ways to make Step skipped: 1) using pattern(link) for many slices 2) for individual slice by clicking on slice top fields or '+':
+picSliceExtension
+
+and clicking on Step name which should be changed until it background becomes white:
+picSkip
 
 Step parameters could be changed using several ways: "edit(save)" form, "Bulk steps modification" form, using pattern. Step is modified on client side without propagating changes to the server. When any Steps in a Slice are changed, Slice has "edit(not saved)" state. Steps could be saved by clicking on 'Save' button:  
  
