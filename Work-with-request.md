@@ -11,7 +11,7 @@ It's a four main concepts in the system: Request, Slice(Chain), Step, Task.
 On request page Steps are grouped by Slices:
 
 pic1
-
+### Step status
 Each Step could have one of the following states:
 * Default - orange background with black border. Step will become a Task after Approval(Submitting).
 * Approved(Submitted) - orange background with green border. Step was submitted for tasks creation. Step are nor mutable.  If no problem occurs, link on Tasks for this Step will be placed below it. 
@@ -21,6 +21,8 @@ Each Step could have one of the following states:
 Also if Slice has a Step with yellow background, it is the link to the Step from other Slice, which are parent for this Slice Steps.
 
 pic2 
+
+### Step submission
 
 To approve and by that submit Steps user could use 'Approve' or 'Approve only steps before' button. Clicking 'Approve' command to approve all Steps in selected Slices is sent. In some cases(e.g. for MC) only first Step will be submitted, other will be changed to "Waiting" state.
 
@@ -40,10 +42,47 @@ picSliceExtension
 
 picSkip
 
+### Step parameters modification
+
 Step parameters could be changed using several ways: slice edit form, "Bulk steps modification" form, using pattern. Step is modified on client side without propagating changes to the server. When any Steps in a Slice are changed, Slice has "edit(not saved)" state. Steps could be saved by clicking on 'Save' button:  
 
 picSave
 
+
+### Cloning steps
+
+To modify steps which are produced faulty tasks or to submit similar slice with some modified option 'Clone' and 'Fix' button could be used. 'Clone' creates slices which has same steps and exactly same slice parameters as selected. If some steps approved in slected slices their status are changed to Default in cloned slices. 
+Using 'Fix' only part of steps in slice are cloned whereas last on not cloned step becomes parent for cloned slice. E.g. if slice has 4 steps and 'Fix' is applied with 'Clone from step 2', then new slice will have two steps, which were 3rd and 4th on selected slice, and second step of selected slice becomes parent of cloned slice.
+
+picbeforeFix
+
+picafterClone
+
+Slices could be cloned to a new request, using 'Menu'->'Clone' option.
+
+### Hiding slices
+
+Slices could be hide, so they are not shown on the request page. It could be useful, then slice has only failed tasks or it was created by mistake. Clicking 'Hide' button hides all selected slices. If some slice was hided by mistake it could be rescued: go to "Show xx hidden slices" link on the bottom of request page and then 'Hide' again wrongly hidden slices
+
+### Find input
+
+
+
+###  Retrying finished tasks
+
+### Filtering, sorting and selecting
+
+### Slice edit form
+
+### Bulk step modification form
+
+### Bulk slice modification form
+
+### Manage tasks
+
+### Open ended requests
+
+### Creating "trains"
 
 
 
