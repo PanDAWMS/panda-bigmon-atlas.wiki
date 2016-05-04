@@ -66,9 +66,14 @@ Slices could be hide, so they are not shown on the request page. It could be use
 
 ### Find input
 
+Input container for a slice could be identified using tags name and job options name. Clicking on 'Find input' system searches container which matches tags from skipped steps at the beginning of the slice and job option name. If containers are found they are shown in droplist where user can choose a right one. After clicking 'Save' chosen container is set as an input for the slice. 
 
+picFindeddatasets
 
 ###  Retrying finished tasks
+
+
+
 
 ### Filtering, sorting and selecting
 
