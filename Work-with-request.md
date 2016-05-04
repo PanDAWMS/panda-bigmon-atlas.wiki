@@ -72,10 +72,12 @@ picFindeddatasets
 
 ###  Retrying finished tasks
 
-
-
+If for some reason task in finished state couldn't be retried and new task is needed to process missed files, such task could be created by clicking 'Retry' button then slice with finished task is selected.
 
 ### Filtering, sorting and selecting
+
+Selecting options in 'Sort' dropdown list slices could be rearranged by 'input dataset name', 'Job options name' or slice id order.
+Clicking on 'Select all' all slices which are shown will be selected/deselected depends on the value of the first shown slice. To select(or deselect) set of consequential slices user can select one slice and holding ctrl select other slice, then all slices between them will be selected.  
 
 ### Slice edit form
 
