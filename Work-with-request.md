@@ -34,11 +34,17 @@ If approved Step has no Tasks defined it status could be changed back to default
 
 picwithreject
 
-It's two ways to make Step skipped: 1) using pattern(link) for many slices 2) for individual slice by clicking on slice top fields or '+':
+It's two ways to make Step skipped: 1) using pattern(link) for many slices 2) using slice edit form:
 picSliceExtension
 
-and clicking on Step name which should be changed until it background becomes white:
+
 picSkip
 
-Step parameters could be changed using several ways: "edit(save)" form, "Bulk steps modification" form, using pattern. Step is modified on client side without propagating changes to the server. When any Steps in a Slice are changed, Slice has "edit(not saved)" state. Steps could be saved by clicking on 'Save' button:  
+Step parameters could be changed using several ways: slice edit form, "Bulk steps modification" form, using pattern. Step is modified on client side without propagating changes to the server. When any Steps in a Slice are changed, Slice has "edit(not saved)" state. Steps could be saved by clicking on 'Save' button:  
+
+picSave
+
+
+
+
  
